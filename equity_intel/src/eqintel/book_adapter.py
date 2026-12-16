@@ -47,3 +47,15 @@ def import_license_registry(con, csv_path):
             n += 1
     con.commit()
     return n
+
+
+def load_price_panel(book, start="2010-01-01", end="2023-12-31", min_days=500):
+    """Long OHLCV frame from the Book, keyed by ISIN (security_id). `end` defaults to 2023-12-31:
+    alpha-engine's 2024-2026 holdout is locked, so research code must not read past it."""
+    import pandas as pd
+    df = pd.read_sql_query(
+        "SELECT isin AS security_id, data AS date, abertura AS open, maximo AS high, minimo AS low, "
+        "fecho_aj AS close, volume FROM precos WHERE data>=? AND data<=? AND isin NOT LIKE 'TK:%'",
+        book, params=(start, end), parse_dates=["date"])
+    n = df.groupby("security_id")["date"].transform("count")
+    return df[n >= min_days]
