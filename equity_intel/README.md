@@ -21,6 +21,7 @@ fundamentais, `filed_at` (ponto-no-tempo).
 
 ```
 pip install -e .[dev] && pytest
+python -m eqintel.monitor --serve 8777 --loop 60 --repo ~/eqintel-work --book-db ~/jarvis/dados/book/armazem.db --results-dir ~/jarvis/dados/eqintel --log-dir ~/jarvis/jarvis-infra/logs   # painel em http://127.0.0.1:8777
 EQINTEL_USER_AGENT='Empresa contacto@exemplo.pt' eqintel edgar 320193
 eqintel licenses     # fontes ainda não liberadas para uso comercial
 ```

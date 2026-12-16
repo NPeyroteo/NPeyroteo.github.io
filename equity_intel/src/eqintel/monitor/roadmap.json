@@ -1,0 +1,13 @@
+{"phases": [
+ {"id": 1, "name": "Fundação de dados", "items": [
+  ["Registo de fontes e licenças", "done"], ["Entidades / identificadores", "done"], ["Adaptadores EDGAR/FRED/preços", "done"],
+  ["Motor de qualidade de dados", "done"], ["Adaptador para o Book (só-leitura)", "done"], ["Atualização automática agendada", "todo"]]},
+ {"id": 2, "name": "Scanner e motor quant", "items": [
+  ["Scanner A: momentum e dislocações", "done"], ["Backtester sem look-ahead", "done"], ["Score composto", "done"], ["Limites de risco", "done"],
+  ["Scanners B-E (resultados, valor, volatilidade, fluxos)", "todo"], ["Backtests reais pré-registados", "todo"], ["Corrida de verificação no Book real", "doing"]]},
+ {"id": 3, "name": "Inteligência corporativa e económica", "items": [
+  ["Grafo de propriedade (13F/GLEIF/10-K)", "todo"], ["Cadeia de abastecimento", "todo"], ["Crédito e capex setorial", "todo"]]},
+ {"id": 4, "name": "Plataforma de IA", "items": [["Agente de research com fontes", "todo"], ["Relatório diário", "todo"], ["Alertas", "todo"]]},
+ {"id": 5, "name": "SaaS comercial", "items": [["Frontend", "todo"], ["Contas e subscrições", "todo"], ["Pagamentos e CRM", "todo"], ["Analítica de produto", "todo"]]},
+ {"id": 6, "name": "Escala e segurança", "items": [["Auditoria de segurança", "todo"], ["API enterprise", "todo"], ["Parecer jurídico MiFID/CMVM", "todo"]]}
+]}
